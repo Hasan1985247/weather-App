@@ -1,0 +1,44 @@
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+
+
+}
+
+body{
+    background: #2e257a;
+}
+.card{
+   
+    width: 90%;
+    max-width: 470px;
+    background: linear-gradient(135deg, #350e5e,5b0c83); 
+    color: #115f12;
+    margin: 20px auto 0;
+    border-radius: 20px;
+    padding: 30px 35px;
+text-align: center;
+}
+.search{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search input{
+    padding: 10px 25px;
+    border: 0;
+    border-radius: 30px;
+    border-radius: 50px;
+    background: #ca9612;
+    height: 60px;
+    font-size: 18px;
+    flex:1;
+    color: #555;
+}
+
+    
